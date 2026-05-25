@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Конвертертация скорости</title>
+</head>
+<body>
+    <div id="app">
+        <h1>{{ title }}</h1>
+
+        <div>
+            <label>
+                Скорость (км/ч):
+                <input 
+                    type="text"
+                    v-bind:value="kmh"
+                    v-on:input="changeKmh"
+                    placeholder="Введите число"
+                >
+            </label>
+        </div>
+
+        <div>
+            <label>
+                Скорость (м/с):
+                <input 
+                    type="text"
+                    v-bind:value="ms"
+                    v-on:input="changeMs"
+                    placeholder="Введите число"
+                >
+            </label>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
